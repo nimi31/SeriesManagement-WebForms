@@ -1,0 +1,9 @@
+D:\MyAspApp\SeriesManagement\Series.DAL\bin\Debug\Series.DAL.dll
+D:\MyAspApp\SeriesManagement\Series.DAL\bin\Debug\Series.DAL.pdb
+D:\MyAspApp\SeriesManagement\Series.DAL\bin\Debug\Series.Entities.dll
+D:\MyAspApp\SeriesManagement\Series.DAL\bin\Debug\Series.Entities.pdb
+D:\MyAspApp\SeriesManagement\Series.DAL\obj\Debug\Series.DAL.csproj.AssemblyReference.cache
+D:\MyAspApp\SeriesManagement\Series.DAL\obj\Debug\Series.DAL.csproj.CoreCompileInputs.cache
+D:\MyAspApp\SeriesManagement\Series.DAL\obj\Debug\Series.DAL.csproj.Up2Date
+D:\MyAspApp\SeriesManagement\Series.DAL\obj\Debug\Series.DAL.dll
+D:\MyAspApp\SeriesManagement\Series.DAL\obj\Debug\Series.DAL.pdb

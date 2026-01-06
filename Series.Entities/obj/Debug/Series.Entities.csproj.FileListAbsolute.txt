@@ -1,0 +1,6 @@
+D:\MyAspApp\SeriesManagement\Series.Entities\bin\Debug\Series.Entities.dll
+D:\MyAspApp\SeriesManagement\Series.Entities\bin\Debug\Series.Entities.pdb
+D:\MyAspApp\SeriesManagement\Series.Entities\obj\Debug\Series.Entities.csproj.AssemblyReference.cache
+D:\MyAspApp\SeriesManagement\Series.Entities\obj\Debug\Series.Entities.csproj.CoreCompileInputs.cache
+D:\MyAspApp\SeriesManagement\Series.Entities\obj\Debug\Series.Entities.dll
+D:\MyAspApp\SeriesManagement\Series.Entities\obj\Debug\Series.Entities.pdb

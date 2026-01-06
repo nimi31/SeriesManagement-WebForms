@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyAspApp\\SeriesManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|D:\\MyAspApp\\SeriesManagement\\seriesmanagement\\manageseries.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|solutionrelative:seriesmanagement\\manageseries.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|D:\\MyAspApp\\SeriesManagement\\seriesmanagement\\addseries.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|solutionrelative:seriesmanagement\\addseries.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|D:\\MyAspApp\\SeriesManagement\\seriesmanagement\\addseries.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|solutionrelative:seriesmanagement\\addseries.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916B451-26B5-4AF3-872C-060D536CB373}|Series.DAL\\Series.DAL.csproj|d:\\myaspapp\\seriesmanagement\\series.dal\\seriesdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916B451-26B5-4AF3-872C-060D536CB373}|Series.DAL\\Series.DAL.csproj|solutionrelative:series.dal\\seriesdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF32236-28ED-4D7E-8286-CB0E5D24AD98}|Series.BAL\\Series.BAL.csproj|D:\\MyAspApp\\SeriesManagement\\series.bal\\seriesbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF32236-28ED-4D7E-8286-CB0E5D24AD98}|Series.BAL\\Series.BAL.csproj|solutionrelative:series.bal\\seriesbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|D:\\MyAspApp\\SeriesManagement\\seriesmanagement\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|solutionrelative:seriesmanagement\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|D:\\MyAspApp\\SeriesManagement\\seriesmanagement\\manageseries.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDF58666-CB0D-4889-B134-4FAD8ABF83FD}|SeriesManagement\\SeriesManagement.csproj|solutionrelative:seriesmanagement\\manageseries.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SeriesDAL.cs",
+              "DocumentMoniker": "D:\\MyAspApp\\SeriesManagement\\Series.DAL\\SeriesDAL.cs",
+              "RelativeDocumentMoniker": "Series.DAL\\SeriesDAL.cs",
+              "ToolTip": "D:\\MyAspApp\\SeriesManagement\\Series.DAL\\SeriesDAL.cs",
+              "RelativeToolTip": "Series.DAL\\SeriesDAL.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwDcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:07:06.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManageSeries.aspx.cs",
+              "DocumentMoniker": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\ManageSeries.aspx.cs",
+              "RelativeDocumentMoniker": "SeriesManagement\\ManageSeries.aspx.cs",
+              "ToolTip": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\ManageSeries.aspx.cs",
+              "RelativeToolTip": "SeriesManagement\\ManageSeries.aspx.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:54:29.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddSeries.aspx.cs",
+              "DocumentMoniker": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\AddSeries.aspx.cs",
+              "RelativeDocumentMoniker": "SeriesManagement\\AddSeries.aspx.cs",
+              "ToolTip": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\AddSeries.aspx.cs",
+              "RelativeToolTip": "SeriesManagement\\AddSeries.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:43:22.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\Web.config",
+              "RelativeDocumentMoniker": "SeriesManagement\\Web.config",
+              "ToolTip": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\Web.config",
+              "RelativeToolTip": "SeriesManagement\\Web.config",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwCgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-05T12:40:00.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SeriesBAL.cs",
+              "DocumentMoniker": "D:\\MyAspApp\\SeriesManagement\\Series.BAL\\SeriesBAL.cs",
+              "RelativeDocumentMoniker": "Series.BAL\\SeriesBAL.cs",
+              "ToolTip": "D:\\MyAspApp\\SeriesManagement\\Series.BAL\\SeriesBAL.cs",
+              "RelativeToolTip": "Series.BAL\\SeriesBAL.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T06:07:32.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddSeries.aspx",
+              "DocumentMoniker": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\AddSeries.aspx",
+              "RelativeDocumentMoniker": "SeriesManagement\\AddSeries.aspx",
+              "ToolTip": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\AddSeries.aspx",
+              "RelativeToolTip": "SeriesManagement\\AddSeries.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-05T06:00:10.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageSeries.aspx",
+              "DocumentMoniker": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\ManageSeries.aspx",
+              "RelativeDocumentMoniker": "SeriesManagement\\ManageSeries.aspx",
+              "ToolTip": "D:\\MyAspApp\\SeriesManagement\\SeriesManagement\\ManageSeries.aspx",
+              "RelativeToolTip": "SeriesManagement\\ManageSeries.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-05T05:59:49.342Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
